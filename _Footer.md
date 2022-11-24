@@ -18,10 +18,11 @@ For Firefox:
 
 3. When I wait for more seconds, echoCancellation in getSettings finally changes. Both autoGainControl and noiseSuppression changes to false with it.
 
-***
+![05_11_11](https://user-images.githubusercontent.com/15974131/203678483-1e58543f-600d-4bc1-ae85-ad1cd1c77c9f.jpg)
+![05_05_59](https://user-images.githubusercontent.com/15974131/203678496-3d437cc2-785e-4987-bb10-3ff0e88c1dcb.jpg)
+![05_04_26](https://user-images.githubusercontent.com/15974131/203678502-b9ac47d2-0e99-4352-8c52-1291cc248400.jpg)
+![05_01_25](https://user-images.githubusercontent.com/15974131/203678507-4abbcd44-0548-449c-a854-92590533ec8c.jpg)
+![04_55_54](https://user-images.githubusercontent.com/15974131/203678514-5840a758-9c05-408e-8634-145e0d16abba.jpg)
+![04_54_34](https://user-images.githubusercontent.com/15974131/203678517-5a2790c7-434f-4981-a527-8fa03c2186d5.jpg)
+![04_51_03](https://user-images.githubusercontent.com/15974131/203678521-d59c26b9-84cc-4d02-9cb5-488d8b51744e.jpg)
 
-![image](https://user-images.githubusercontent.com/15974131/203677870-be802389-457b-4fdb-89fd-8ad5b8918276.png)
-![image](https://user-images.githubusercontent.com/15974131/203677887-92ad5206-173f-4d8d-aac3-97d701f2bb3f.png)
-![image](https://user-images.githubusercontent.com/15974131/203677907-0edf9e16-ffc7-40b8-9fc8-1d25abe218e1.png)
-![image](https://user-images.githubusercontent.com/15974131/203677916-98c9ee20-6807-435e-a617-cad9ef6957bf.png)
-![image](https://user-images.githubusercontent.com/15974131/203677896-531c45f7-bdbc-46c0-b3de-dc67fb5f07ba.png)
