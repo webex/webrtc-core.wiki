@@ -18,6 +18,8 @@ For Firefox:
 
 3. When I wait for more seconds, echoCancellation in getSettings finally changes. Both autoGainControl and noiseSuppression changes to false with it.
 
+***
+
 ![05_11_11](https://user-images.githubusercontent.com/15974131/203678483-1e58543f-600d-4bc1-ae85-ad1cd1c77c9f.jpg)
 ![05_05_59](https://user-images.githubusercontent.com/15974131/203678496-3d437cc2-785e-4987-bb10-3ff0e88c1dcb.jpg)
 ![05_04_26](https://user-images.githubusercontent.com/15974131/203678502-b9ac47d2-0e99-4352-8c52-1291cc248400.jpg)
