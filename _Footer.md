@@ -1,1 +1,1 @@
-test
+test result of invoking `audioTrack.getMediaStreamTrack().getSettings()` and `audioTrack.getMediaStreamTrack().getConstraints()`
