@@ -8,7 +8,7 @@ The result of `audioTrack.getMediaStreamTrack().getConstraints()` just contains 
 
 2. After apply constraints manually. getSettings result doesn't change, getConstraints result does not change directly, but after several seconds, getConstraints changes.
 
-3.When I wait for more seconds, getSettings result still doesn't change any more.
+3. When I wait for more seconds, getSettings result still doesn't change any more.
 
 For Firefox:
 
