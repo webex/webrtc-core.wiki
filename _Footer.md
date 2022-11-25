@@ -20,6 +20,10 @@ For Firefox:
 
 ***
 
+conclusion: We can check current browser supported constraint list via `navigator.mediaDevices.getSupportedConstraints()`, for constraints that are not in the list, it doesn't work if we pass to browser.
+
+***
+
 ![04_51_03](https://user-images.githubusercontent.com/15974131/203678521-d59c26b9-84cc-4d02-9cb5-488d8b51744e.jpg)
 ![04_54_34](https://user-images.githubusercontent.com/15974131/203678517-5a2790c7-434f-4981-a527-8fa03c2186d5.jpg)
 ![04_55_54](https://user-images.githubusercontent.com/15974131/203678514-5840a758-9c05-408e-8634-145e0d16abba.jpg)
